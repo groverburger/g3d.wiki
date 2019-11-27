@@ -1,5 +1,5 @@
 # Overview
-Scenes are the basic component of ss3d. A scene stores many things essential to a 3d experience, such as the camera, the models in the scene, and the illumination data. 
+A Scene is the basic component of ss3d. A scene stores many things essential to a 3d experience: the camera, models, and the illumination data. 
 
 # Constructor
 - `Engine.newScene()`
