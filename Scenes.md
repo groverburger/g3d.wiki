@@ -35,4 +35,4 @@ Will change the Scene's render output size to the new width and height given. Us
 
 - `Scene:render()`
 
-Useful to be called in `love.draw`. Will attempt to render all models in the Scene from the perspective of the Scene's camera. The resulting image will be stored in the Scene's `threeCanvas` and draw it to the screen.
+Useful to be called in `love.draw`. Will attempt to render all models in the Scene from the perspective of the Scene's camera. The resulting image will be stored in the Scene's `threeCanvas` and subsequently drawn to the screen.
