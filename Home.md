@@ -19,3 +19,4 @@
 
 - [[My obj won't load]]
 - [[Can't render models to canvas]]
+- [[Everything is stretched when I change the window size]]
