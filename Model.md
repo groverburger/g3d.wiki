@@ -1,7 +1,8 @@
 # Model
 
 A g3d object that lets you draw 3D meshes with position, rotation, and scale.<br/>
-A Model can be created using `Model:new(mesh, texture, translation, rotation, scale)`
+A Model can be created using `Model:new(mesh, texture, translation, rotation, scale)`.
+Use the function `Model:draw()` in `love.draw` to draw a model to the screen.
 
 <br/>
 <br/>
