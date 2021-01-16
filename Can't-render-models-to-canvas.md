@@ -1,5 +1,8 @@
-If you try to render models to a canvas, it most likely won't work.<br/>
-Instead of `love.graphics.setCanvas(yourCanvasHere)`, use `love.graphics.setCanvas({yourCanvasHere, depth=true})`.<br/>
+The first time you try to render models to a canvas, it most likely won't work.<br/>
+Instead of using `love.graphics.setCanvas(yourCanvasHere)`, use `love.graphics.setCanvas({yourCanvasHere, depth=true})`.<br/>
+This `depth=true` setting allows 3D models to be rendered on the canvas.
+
+
 Most of the time when working with canvases, you want to clear your canvas after it's set. If you are still having problems, try doing `love.graphics.clear(0,0,0,0)` after setting your canvas to be active.
 
 
