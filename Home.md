@@ -10,7 +10,7 @@
    \_/__/    
 ```
 
-Getting Started:
+# Getting Started
 
 1. Download the latest release version
 2. Add the `g3d` subfolder folder to your project
@@ -18,7 +18,8 @@ Getting Started:
 
 [[How Does 3D Rendering Work?]]
 
-g3d Functionality:
+# g3d Functionality
 
 - [[Model]]
 - [[Camera]]
+- [[Collision Detection]]
