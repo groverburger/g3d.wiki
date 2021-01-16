@@ -14,3 +14,8 @@
 - [[Model]]
 - [[Camera]]
 - [[Collision Detection]]
+
+# FAQ
+
+- [[My obj won't load]]
+- [[Can't render models to canvas]]
