@@ -1,8 +1,8 @@
 # 3D Rendering Basics
 
 Everything that is rendered using a GPU is made up of polygons, and is rendered using a shader.<br/>
-In Love, even these 2D sprites and shapes are made up of polygons, and are rendered using simple shaders that Love already has implemented for you.<br/>
-g3D simply uses Love's built-in Mesh object and adds Z-coordinates, using a custom shader to render these 3D models onto the screen.
+Even Love's simple 2D sprites and shapes are made up of polygons, and are rendered using simple shaders that Love already has implemented for you under the hood.<br/>
+g3d simply uses Love's built-in [Mesh](https://love2d.org/wiki/Mesh) object and adds Z-coordinates, using a custom shader to render these 3D models onto the screen.
 
 ## Into to Shaders
 
@@ -41,6 +41,8 @@ The Model Matrix specifies the transformations applied to the current model bein
 The View Matrix specifies where the camera is and where it's looking.<br/>
 The Projection Matrix specifies the camera's near clip plane, far clip plane, FOV, and aspect ratio.
 
+For more information on this topic, check out [this article](https://solarianprogrammer.com/2013/05/22/opengl-101-matrices-projection-view-model/). The same concepts that apply to OpenGL apply here, because it's all graphics programming at the end of the day.
+
 ## Putting It All Together
 
 The trick for turning a 3D point into a 2D point correctly is to multiply these matrices and that 3D point in this order in the vertex shader:
@@ -74,4 +76,4 @@ MeshShader = LG.newShader [[
 That's it!
 
 
-All g3d adds on top of this one more thing to its shader to make `love.graphics.setColor()` work correctly, and convenient functions for working with the Camera and Models.
+g3d adds on top of this in its shader to make `love.graphics.setColor()` work correctly and fully translucent pixels not render. Check out the differences by looking at G3DShader defined in `init.lua`!
