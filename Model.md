@@ -67,10 +67,14 @@ Arguments:
 - `scale` optional, defaults to `({1,1,1})`
     - a vector representing the scale of the Model in each axis.
 
-## Model:makeNormals()
+## Model:makeNormals(isFlipped)
 
 Automatically adds normals to the Model's mesh.<br/>
 The resulting normals are computed as face normals, instead of smoothed vertex normals.<br/>
+
+Arguments:
+- `isFlipped` optional, defaults to `false`
+    - a boolean that represents whether the normals should be flipped the opposite direction. Useful if your model has a different winding order from what g3d expects.
 
 ## Model:setTransform(translation, rotation, scale)
 
