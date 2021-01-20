@@ -1,8 +1,8 @@
 # Model
 
 A g3d object that lets you draw 3D meshes with position, rotation, and scale.<br/>
-A Model can be created using `Model:new(mesh, texture, translation, rotation, scale)`.<br/>
-Use the function `Model:draw()` in `love.draw` to draw a model to the screen.
+A Model can be created using `model = g3d.newModel(mesh, texture, translation, rotation, scale)`.<br/>
+Use the function `model:draw()` in `love.draw` to draw a model to the screen.
 
 <br/>
 <br/>
@@ -12,7 +12,7 @@ Use the function `Model:draw()` in `love.draw` to draw a model to the screen.
 
 ## shader
 
-Defaults to the built-in `G3DShader`.<br/>
+Defaults to the built-in shader defined in `shader.lua`.<br/>
 You can modify this to have the Model render itself with your own custom shader.
 
 ## verts
@@ -51,7 +51,7 @@ vertexFormat = {
 
 # Model Functions
 
-## Model:new(mesh, texture, translation, rotation, scale)
+## g3d.newModel(mesh, texture, translation, rotation, scale)
 
 Creates a new Model object.<br/>
 
