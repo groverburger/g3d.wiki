@@ -7,16 +7,18 @@
 2. Add the `g3d` subfolder folder to your project
 3. Add `g3d = require "g3d"` to the top of your `main.lua` file
 
-[[How Does 3D Rendering Work?]]
-
 # g3d Functionality
 
 - [[Model]]
 - [[Camera]]
-- [[Collision Detection]]
 
 # FAQ
 
 - [[My obj won't load]]
 - [[Can't render models to canvas]]
 - [[Everything is stretched when I change the window size]]
+
+# Going Farther
+
+- [[How Does 3D Rendering Work?]]
+- [[Collision Detection]]
