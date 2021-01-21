@@ -60,11 +60,11 @@ Arguments:
     - either a path to an obj file or a custom list of vectors.
 - `texture` 
     - either be a path to an image or a Love image object.
-- `translation` optional, defaults to `({0,0,0})`
+- `translation` optional, defaults to `{0,0,0}`
     - a vector representing where the Model is in space.
-- `rotation` optional, defaults to `({0,0,0})`
+- `rotation` optional, defaults to `{0,0,0}`
     - a vector representing the rotation of the Model in space.
-- `scale` optional, defaults to `({1,1,1})`
+- `scale` optional, defaults to `{1,1,1}`
     - a vector representing the scale of the Model in each axis.
 
 ## Model:makeNormals(isFlipped)
@@ -82,11 +82,11 @@ The arguments to this function are vectors in the form of {x,y,z}.<br/>
 Sets the model's translation, rotation, and scale - collectively called the Model's transform.<br/>
 
 Arguments:
-- `translation` optional, defaults to `({0,0,0})`
+- `translation` optional, defaults to `{0,0,0}`
     - a vector representing where the Model is in space.
-- `rotation` optional, defaults to `({0,0,0})`
+- `rotation` optional, defaults to `{0,0,0}`
     - a vector representing the rotation of the Model in space.
-- `scale` optional, defaults to `({1,1,1})`
+- `scale` optional, defaults to `{1,1,1}`
     - a vector representing the scale of the Model in each axis.
 
 ## Model:setTranslation(tx,ty,tz)
