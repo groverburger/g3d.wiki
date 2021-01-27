@@ -13,7 +13,7 @@ From this, the fragment shader spits out a color and that color is what is rende
 
 For context, Love's default shader looks something like this:
 ```lua
-MeshShader = LG.newShader [[
+BasicShader = love.graphics.newShader [[
     #ifdef VERTEX
         vec4 position(mat4 transform_projection, vec4 vertex_position)
         {
@@ -52,7 +52,7 @@ projectionMatrix * viewMatrix * modelMatrix * vertex_position;
 
 Therefore, a 3D shader would look like this:
 ```lua
-MeshShader = LG.newShader [[
+ThreeDeeShader = love.graphics.newShader [[
     uniform mat4 projectionMatrix;
     uniform mat4 modelMatrix;
     uniform mat4 viewMatrix;
