@@ -30,7 +30,7 @@ MeshShader = LG.newShader [[
 ]]
 ```
 
-## The Three Musketeers
+## Sugar, spice, and everything matrices
 
 There are three ingredients to making a 3D shader:
 - Model Matrix
@@ -50,7 +50,7 @@ The trick for turning a 3D point into a 2D point correctly is to multiply these 
 projectionMatrix * viewMatrix * modelMatrix * vertex_position;
 ```
 
-Therefore, a 3D shader in Love would look like this:
+Therefore, a 3D shader would look like this:
 ```lua
 MeshShader = LG.newShader [[
     uniform mat4 projectionMatrix;
@@ -73,7 +73,19 @@ MeshShader = LG.newShader [[
 ]]
 ```
 
-That's it!
+All that's left is to use the shader to draw some polygon meshes. Love thankfully has a built-in Mesh object, I recommend about it on the wiki [here](https://love2d.org/wiki/Mesh).
+Because Love's Meshes are not by default set up for 3D, we need to modify their Vertex Format, in other words the type and amount of data stored in each vertex. We basically want to add a dimension to position so instead of being only (x,y) it includes z, giving us (x,y,z).
 
+g3d's Vertex Format looks like this:
+```
+model.vertexFormat = {
+    {"VertexPosition", "float", 3},
+    {"VertexTexCoord", "float", 2},
+    {"VertexNormal", "float", 3},
+    {"VertexColor", "byte", 4},
+}
+```
+
+This vertex format includes 3 vertex positions instead of only 2, which adds the third dimension as stated earlier. This vertex format also specifies places to put texture coordinate data, normal data, and color data in each vertex.
 
 g3d adds on top of this in its shader to make `love.graphics.setColor()` work correctly and fully translucent pixels not render. Check out the differences by looking at G3DShader defined in `init.lua`!
