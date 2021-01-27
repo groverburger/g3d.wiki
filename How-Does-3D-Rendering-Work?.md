@@ -88,4 +88,6 @@ model.vertexFormat = {
 
 This vertex format includes 3 vertex positions instead of only 2, which adds the third dimension as stated earlier. This vertex format also specifies places to put texture coordinate data, normal data, and color data in each vertex.
 
+Except for VertexNormal, all of these Vertex Format options have some built-in Love comparability. This is why they do not have to be declared with the `attribute` declaration in the shader code. This built-in functionality also makes the `vec4 vertex_position` argument in the vertex shader always populated with the `VertexPosition` vertex format option.
+
 g3d adds on top of this in its shader to make `love.graphics.setColor()` work correctly and fully translucent pixels not render. Check out the differences by looking at G3DShader defined in `init.lua`!
