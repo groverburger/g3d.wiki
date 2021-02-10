@@ -9,49 +9,47 @@ Unlike Model, camera cannot be instantiated. There can only ever be one camera.<
 
 # Camera Properties
 
-The camera is initialized as follows:
+The camera is initialized with the following values:
 ```lua
-local camera = {
-    fov = math.pi/2,
-    nearClip = 0.01,
-    farClip = 1000,
-    aspectRatio = love.graphics.getWidth()/love.graphics.getHeight(),
-    position = {0,0,0},
-    target = {0,0,0},
-    down = {0,-1,0},
-}
+g3d.camera.fov = math.pi/2
+g3d.camera.nearClip = 0.01
+g3d.camera.farClip = 1000
+g3d.camera.aspectRatio = love.graphics.getWidth()/love.graphics.getHeight()
+g3d.camera.position = {0,0,0}
+g3d.camera.target = {0,0,0}
+g3d.camera.down = {0,-1,0}
 ```
 
-## fov
+## g3d.camera.fov
 
 Stands for Field of View, and is an angle in radians specifying how "wide" your camera is.
 
-## nearClip
+## g3d.camera.nearClip
 
 A number denoting how far your Near Clipping Plane is from your camera's position.<br/>
 Check out [the Wikipedia article](https://en.wikipedia.org/wiki/Clipping_\(computer_graphics\)) for more information.
 
-## farClip
+## g3d.camera.farClip
 
 A number denoting how far your Far Clipping Plane is from your camera's position<br/>
 Check out [the Wikipedia article](https://en.wikipedia.org/wiki/Clipping_\(computer_graphics\)) for more information.
 
-## aspectRatio
+## g3d.camera.aspectRatio
 
 A ratio (width/height) that adjusts the camera according to your game window so things aren't stretched weirdly when your game window isn't a perfect square.<br/>
 Also see [[Everything is stretched when I change the window size]] for more information.
 
-## position
+## g3d.camera.position
 
 The position of your camera in the world.<br/>
 This is a 3D vector.
 
-## target
+## g3d.camera.target
 
 The point where your camera is looking in the world.<br/>
 This is a 3D vector.
 
-## down
+## g3d.camera.down
 
 A 3D vector which represents which way down is.<br/>
 This is used for matrix math calculations.<br/>
@@ -125,3 +123,34 @@ This uses standard WASD movement, with left shift to fly down and spacebar to fl
 This does not implement collisions with any other models, that is something you must implement.<br/>
 
 If you want collisions, take a look at the [[Collision Detection]] page.
+
+## g3d.camera.updateViewMatrix(shader)
+
+Updates the camera's view matrix and passes it to the shader given. If no shader is given, this matrix is passed to g3d's default shader.<br>
+The view matrix houses data about where the camera is, and in what direction the camera is looking.<br>
+This function is also called by `g3d.camera.lookAt` and `g3d.camera.lookInDirection`.
+
+Arguments:
+- `shader` optional, defaults to g3d's default shader
+    - shader in which the view matrix should be passed to.
+
+## g3d.camera.updateProjectionMatrix(shader)
+
+Updates the camera's perspective projection matrix and passes it to the shader given. If no shader is given, this matrix is passed to g3d's default shader.<br>
+The projection matrix houses data about the camera's fov and aspect ratio.<br>
+This function is called automatically when g3d is initialized to construct the default camera.
+
+Arguments:
+- `shader` optional, defaults to g3d's default shader
+    - shader in which the view matrix should be passed to.
+
+## g3d.camera.updateOrthographicMatrix(size, shader)
+
+Updates the camera's orthographic projection matrix and passes it to the shader given. If no shader is given, this matrix is passed to g3d's default shader.<br>
+The orthographic projection matrix houses data about the camera's fov and aspect ratio, but projects the camera orthographically.<br>
+
+Arguments:
+- `size` optional, defaults to 5.
+    - a number representing the size of the orthographic view.
+- `shader` optional, defaults to g3d's default shader
+    - shader in which the view matrix should be passed to.
