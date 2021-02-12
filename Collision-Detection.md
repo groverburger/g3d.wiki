@@ -1,4 +1,4 @@
-g3d no longer offers collision detection built-in, instead focusing only on making 3D rendering as simple as possible. Some simple integrated solution may come in a later version, however.
+The current release of g3d no longer offers collision detection built-in, instead focusing only on making 3D rendering as simple as possible. The next release of g3d will probably have collisions, though. You can take a look at the `collisions.lua` file on the main branch right now, if you want.
 
 The [CPML library](https://github.com/excessive/cpml) has a very nice 3D collision API, as well as many other various math functions. This is my top recommendation.
 
