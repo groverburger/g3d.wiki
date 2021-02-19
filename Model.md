@@ -103,8 +103,7 @@ Arguments:
 
 ## Model:setRotation(rx,ry,rz)
 
-Set just the rotation of this model.<br>
-Note: this method of rotation suffers from gimbal lock, and could be improved using Quaternions.<br/>
+Set just the rotation of this model using Euler angles.<br>
 
 Arguments:
 - `rx`
@@ -113,6 +112,21 @@ Arguments:
     - a number representing the y rotation
 - `rz`
     - a number representing the z rotation
+
+## Model:setQuaternionRotation(x,y,z,angle)
+
+Set just the rotation of this model using a quaternion.<br>
+An "easy" way to think of quaternions is as a 3D vector plus how much the object should rotate around that 3D vector.<br>
+
+Arguments:
+- `x`
+    - a number representing the x axis of rotation
+- `y`
+    - a number representing the y axis of rotation
+- `z`
+    - a number representing the z axis of rotation
+- `angle`
+    - a number representing how much the model should rotate around the given axis, given in radians
 
 ## Model:setScale(sx,sy,sz)
 
