@@ -11,6 +11,7 @@
 
 - [[Model]]
 - [[Camera]]
+- [[Collision]]
 
 # FAQ
 
@@ -21,4 +22,3 @@
 # Going Farther
 
 - [[How Does 3D Rendering Work?]]
-- [[Collision Detection]]
