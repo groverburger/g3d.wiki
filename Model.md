@@ -140,6 +140,10 @@ Arguments:
 - `sz`
     - a number representing the scale in the z dimension
 
-## Model:draw()
+## Model:draw(shader)
 
 Draws the Model.
+
+Arguments:
+- `shader` optional, defaults to g3d's build in shader
+    - a shader with which the model will be drawn
