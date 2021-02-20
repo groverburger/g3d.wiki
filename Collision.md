@@ -3,6 +3,10 @@
 A new feature in g3d version 1.3<br>
 Adds functions to the Model class which allow it to perform some basic collision detection.
 <br>
+### Note!
+None of these collision functions do not take a Model's rotation into account!<br>
+They do however account for scale and position.
+<br>
 <br>
 <br>
 
