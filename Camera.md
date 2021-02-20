@@ -122,7 +122,7 @@ end
 This uses standard WASD movement, with left shift to fly down and spacebar to fly up.<br/>
 This does not implement collisions with any other models, that is something you must implement.<br/>
 
-If you want collisions, take a look at the [[Collision Detection]] page.
+If you want collisions, take a look at the [[Collision]] page.
 
 ## g3d.camera.updateViewMatrix(shader)
 
