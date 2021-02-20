@@ -1,6 +1,6 @@
 # Collision
 
-A new feature in g3d version 1.3
+A new feature in g3d version 1.3<br>
 Adds functions to the Model class which allow it to perform some basic collision detection.
 <br>
 <br>
