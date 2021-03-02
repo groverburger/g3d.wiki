@@ -4,6 +4,12 @@ Everything that is rendered using a GPU is made up of polygons, and is rendered 
 Even Love's simple 2D sprites and shapes are made up of polygons, and are rendered using simple shaders that Love already has implemented for you under the hood.<br/>
 g3d simply uses Love's built-in [Mesh](https://love2d.org/wiki/Mesh) object and adds Z-coordinates, using a custom shader to render these 3D models onto the screen.
 
+<br/>
+<br/>
+
+Also see [this repo, which is one of the simplest possible 3D programs in LOVE](https://github.com/groverburger/simplest_3d/).
+
+
 ## Into to Shaders
 
 Each shader is made up of two main components, the Vertex Shader and the Fragment Shader.<br/>
@@ -91,3 +97,8 @@ This vertex format includes 3 vertex positions instead of only 2, which adds the
 Except for VertexNormal, all of these Vertex Format options have some built-in Love comparability. This is why they do not have to be declared with the `attribute` declaration in the shader code. This built-in functionality also makes the `vec4 vertex_position` argument in the vertex shader always populated with the `VertexPosition` vertex format option.
 
 g3d adds on top of this in its shader to make `love.graphics.setColor()` work correctly and fully translucent pixels not render. Check out the differences by looking at G3DShader defined in `init.lua`!
+
+<br/>
+
+You can see all of this stuff you just read about in [this example repo here](https://github.com/groverburger/simplest_3d/).
+
