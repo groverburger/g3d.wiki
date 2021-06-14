@@ -144,7 +144,7 @@ Arguments:
 - `shader` optional, defaults to g3d's default shader
     - shader in which the view matrix should be passed to.
 
-## g3d.camera.updateOrthographicMatrix(size, shader)
+## g3d.camera.updateOrthographicMatrix(shader, size)
 
 Updates the camera's orthographic projection matrix and passes it to the shader given. If no shader is given, this matrix is passed to g3d's default shader.<br>
 The orthographic projection matrix houses data about the camera's fov and aspect ratio, but projects the camera orthographically.<br>
