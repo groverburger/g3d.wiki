@@ -113,10 +113,9 @@ Arguments:
 - `rz`
     - a number representing the z rotation
 
-## Model:setQuaternionRotation(x,y,z,angle)
+## Model:setAxisAngleRotation(x,y,z,angle)
 
-Set just the rotation of this model using a quaternion.<br>
-An "easy" way to think of quaternions is as a 3D vector plus how much the object should rotate around that 3D vector.<br>
+Set the model's rotation around the axis specified.<br>
 
 Arguments:
 - `x`
@@ -127,6 +126,20 @@ Arguments:
     - a number representing the z axis of rotation
 - `angle`
     - a number representing how much the model should rotate around the given axis, given in radians
+
+## Model:setQuaternionRotation(x,y,z,w)
+
+Set just the rotation of this model using a quaternion.<br>
+
+Arguments:
+- `x`
+    - a number representing the first component of the quaternion
+- `y`
+    - a number representing the second component of the quaternion
+- `z`
+    - a number representing the third component of the quaternion
+- `w`
+    - a number representing the fourth component of the quaternion
 
 ## Model:setScale(sx,sy,sz)
 
