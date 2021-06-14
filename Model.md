@@ -160,3 +160,9 @@ Draws the Model.
 Arguments:
 - `shader` optional, defaults to g3d's build in shader
     - a shader with which the model will be drawn
+
+## Model:compress()
+
+Compresses the model so that it takes less space in memory. This is mainly useful for models that have hundreds or thousands of triangles.<br>
+
+Note: This function requires FFI to be enabled. Also, models can no longer be used for collision detection after they have been compressed.
