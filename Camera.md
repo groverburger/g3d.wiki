@@ -17,7 +17,7 @@ g3d.camera.farClip = 1000
 g3d.camera.aspectRatio = love.graphics.getWidth()/love.graphics.getHeight()
 g3d.camera.position = {0,0,0}
 g3d.camera.target = {0,0,0}
-g3d.camera.down = {0,-1,0}
+g3d.camera.up = {0,-1,0}
 ```
 
 ## g3d.camera.fov
@@ -49,11 +49,10 @@ This is a 3D vector.
 The point where your camera is looking in the world.<br/>
 This is a 3D vector.
 
-## g3d.camera.down
+## g3d.camera.up
 
-A 3D vector which represents which way down is.<br/>
-This is used for matrix math calculations.<br/>
-Most of the time, cameras in 3D graphics use an up vector instead, but because of how negative y is up in Love, a down vector is more convenient.
+A 3D vector which represents which way up is.<br/>
+This is used for matrix math calculations.
 
 <br/>
 <br/>
