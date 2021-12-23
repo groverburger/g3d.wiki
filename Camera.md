@@ -153,3 +153,11 @@ Arguments:
     - a number representing the size of the orthographic view.
 - `shader` optional, defaults to g3d's default shader
     - shader in which the view matrix should be passed to.
+
+## g3d.camera.sendMatricesToShader(shader)
+
+Sends both of the camera's matrices to the shader given.<br>
+
+Arguments:
+- `shader`
+    - shader in which the camera's matrices should be passed to.
