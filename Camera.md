@@ -1,11 +1,9 @@
 # Camera
 
+Last updated for g3d version 1.5.1
+
 The camera is what is used to render your g3d Models, and is initialized automatically when you load g3d.<br/>
 Unlike Model, camera cannot be instantiated. There can only ever be one camera.<br/>
-
-<br/>
-<br/>
-<br/>
 
 # Camera Properties
 
@@ -53,10 +51,6 @@ This is a 3D vector.
 
 A 3D vector which represents which way up is.<br/>
 This is used for matrix math calculations.
-
-<br/>
-<br/>
-<br/>
 
 # Camera Functions
 
