@@ -123,41 +123,23 @@ This does not implement collisions with any other models, that is something you 
 
 If you want collisions, take a look at the [[Collision]] page.
 
-## g3d.camera.updateViewMatrix(shader)
+## g3d.camera.updateViewMatrix()
 
-Updates the camera's view matrix and passes it to the shader given. If no shader is given, this matrix is passed to g3d's default shader.<br>
+Updates the camera's view matrix.<br>
 The view matrix houses data about where the camera is, and in what direction the camera is looking.<br>
 This function is also called by `g3d.camera.lookAt` and `g3d.camera.lookInDirection`.
 
-Arguments:
-- `shader` optional, defaults to g3d's default shader
-    - shader in which the view matrix should be passed to.
+## g3d.camera.updateProjectionMatrix()
 
-## g3d.camera.updateProjectionMatrix(shader)
-
-Updates the camera's perspective projection matrix and passes it to the shader given. If no shader is given, this matrix is passed to g3d's default shader.<br>
+Updates the camera's perspective projection matrix.<br>
 The projection matrix houses data about the camera's fov and aspect ratio.<br>
 This function is called automatically when g3d is initialized to construct the default camera.
 
-Arguments:
-- `shader` optional, defaults to g3d's default shader
-    - shader in which the view matrix should be passed to.
+## g3d.camera.updateOrthographicMatrix(size)
 
-## g3d.camera.updateOrthographicMatrix(shader, size)
-
-Updates the camera's orthographic projection matrix and passes it to the shader given. If no shader is given, this matrix is passed to g3d's default shader.<br>
+Updates the camera's orthographic projection matrix.<br>
 The orthographic projection matrix houses data about the camera's fov and aspect ratio, but projects the camera orthographically.<br>
 
 Arguments:
 - `size` optional, defaults to 5.
     - a number representing the size of the orthographic view.
-- `shader` optional, defaults to g3d's default shader
-    - shader in which the view matrix should be passed to.
-
-## g3d.camera.sendMatricesToShader(shader)
-
-Sends both of the camera's matrices to the shader given.<br>
-
-Arguments:
-- `shader`
-    - shader in which the camera's matrices should be passed to.
