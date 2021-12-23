@@ -1,5 +1,7 @@
 # Collisions
 
+Last updated for g3d version 1.5.1
+
 ## g3d.collisions.closestPoint(verts, transform, x, y, z)
 
 Finds the closest point to the point given on the mesh defined by the vertex list given, interpreted as triangles.<br>
