@@ -56,13 +56,13 @@ uniform bool isCanvasEnabled;
 Implementing these four variables allows the vertex shader to automatically work with g3d.
 Furthermore, the vertex position should be transformed by these matrices to result in the screen position like so:
 ```glsl
-    vec4 screenPosition = projectionMatrix * viewMatrix * modelMatrix * vertexPosition;
-    
-    if (isCanvasEnabled) {
-        screenPosition.y *= -1.0;
-    }
+vec4 screenPosition = projectionMatrix * viewMatrix * modelMatrix * vertexPosition;
 
-    return screenPosition;
+if (isCanvasEnabled) {
+    screenPosition.y *= -1.0;
+}
+
+return screenPosition;
 ```
 
 The screen position should also be mirrored vertically when the canvas is enabled, and returned as the final result of the shader.
