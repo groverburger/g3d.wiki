@@ -12,12 +12,14 @@
 - [[Model]]
 - [[Camera]]
 - [[Collision]]
+- [[Creating custom g3d shaders]]
 
 # FAQ
 
 - [[My obj won't load]]
 - [[Can't render models to canvas]]
 - [[Everything is stretched when I change the window size]]
+- [[Polygons aren't rendering properly with depth]]
 
 # Going Farther
 
